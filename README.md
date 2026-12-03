@@ -82,8 +82,8 @@ a leaner setting and peaks at about 1.52 GB, with the same speed and the same st
 ## Windows
 
 You need Windows 11 version 22H2 or later on an x64 or ARM64 PC and .NET Framework 4.8.1 or
-later. Stems Cache supports rekordbox 7.2.19 and 7.2.20. Turn on STEMS in rekordbox once so it
-downloads its STEMS Engine. In **Preferences › Extensions › STEMS**, choose
+later. Stems Cache supports rekordbox 7.2.19, 7.2.20 and 7.3.0. Turn on STEMS in rekordbox once
+so it downloads its STEMS Engine. In **Preferences › Extensions › STEMS**, choose
 **Prioritize sound quality**.
 
 1. **Quit rekordbox.** Open PowerShell from the Start menu as a normal user, paste the line
@@ -401,10 +401,10 @@ the Demucs v4 stems. It doesn't touch USB exports, CDJs or any other hardware.
 **Does it work with streaming tracks?** No. rekordbox doesn't separate streaming tracks, so STEMS,
 and RB Stems Plus with it, works only on tracks you have as files.
 
-**Which rekordbox versions work?** Stems Cache in 1.5.0 supports rekordbox 7.2.17, 7.2.18,
-7.2.19 and 7.2.20 on Mac, and 7.2.19 and 7.2.20 on Windows. Demucs v4 works with the STEMS
-Engine versions RB Stems Plus knows. The app checks for updates to the list and tells you if
-your version isn't on it.
+**Which rekordbox versions work?** Stems Cache in 1.5.1 supports rekordbox 7.2.17, 7.2.18,
+7.2.19, 7.2.20 and 7.3.0 on Mac, and 7.2.19, 7.2.20 and 7.3.0 on Windows. Demucs v4 works with
+the STEMS Engine versions RB Stems Plus knows. The app checks for updates to the list and tells
+you if your version isn't on it.
 
 **Which Macs? Windows?** See [Before you install](#before-you-install) for Mac and
 [Windows](#windows) for PC requirements.

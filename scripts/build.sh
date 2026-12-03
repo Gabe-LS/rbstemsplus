@@ -138,7 +138,7 @@ model_size=308572524
 previous_models=""
 # payload.json's "compatible" block: rekordbox versions Stems Cache may be installed on, the
 # ONNX Runtime the bridge expects, the STEMS Engine versions our Demucs v4 model fits.
-compat_rekordbox="7.2.17 7.2.18 7.2.19 7.2.20"
+compat_rekordbox="7.2.17 7.2.18 7.2.19 7.2.20 7.3.0"
 compat_ort_prefix="1.18."
 compat_stems_engine="0002"
 # Windows compatibility (release.md §1.2): VERSION=original SHA-256:PE code SHA-256.
@@ -147,8 +147,8 @@ compat_stems_engine="0002"
 # RBSTEMSPLUS_TEST_WIN_ORT_SHA256 (one hash per listed version, in the same order).
 # The PE code digest was measured on the owner's PC (scripts/win-ort-code.py's three-range
 # rule): both originals give the same one (17,729,456 bytes each, the certificate table at 17718784,
-# 10672 bytes, ending at EOF).
-compat_win_ort_bind="7.2.19=e7a702e13bd3e487705204d518c96f1f116aa25b0ac584741838e20bc1ff6e9f:c494de0389f8f36c1cd45b6ec0e32e2b083a4d5c2bb50d06fbef99f77a9cd8c2 7.2.20=3e55ab558136c0cf413c1e3873faff7c28807bf4b178712a2124e5efd4e03acd:c494de0389f8f36c1cd45b6ec0e32e2b083a4d5c2bb50d06fbef99f77a9cd8c2"
+# 10672 bytes, ending at EOF). 7.3.0's original (re-signed only) gives the same digest too.
+compat_win_ort_bind="7.2.19=e7a702e13bd3e487705204d518c96f1f116aa25b0ac584741838e20bc1ff6e9f:c494de0389f8f36c1cd45b6ec0e32e2b083a4d5c2bb50d06fbef99f77a9cd8c2 7.2.20=3e55ab558136c0cf413c1e3873faff7c28807bf4b178712a2124e5efd4e03acd:c494de0389f8f36c1cd45b6ec0e32e2b083a4d5c2bb50d06fbef99f77a9cd8c2 7.3.0=960de137a2826c6cbdb847f4edd7859be23f9005b6f616abd0c887aa9817340e:c494de0389f8f36c1cd45b6ec0e32e2b083a4d5c2bb50d06fbef99f77a9cd8c2"
 compat_win_stems_engine="0002"
 # T11 proves 48 kHz on the owner's PC (2026-11-19); executable SHA-256 from its T2 preflight.
 # 7.2.20.0354: the PC's T2 matched 30/30 key rows at 48, 96 and 22.05 kHz.

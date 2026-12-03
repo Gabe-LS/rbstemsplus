@@ -224,7 +224,9 @@ ver_gt() {
 }
 
 # Owner decisions 2026-11-19 (T27/N6): the Mac and Windows performance gates both start here.
-perf_min=1.5.1
+# Owner decision 2026-12-03 (hotfix 1.5.1 only): 1.5.1 is a payload-only release that carries the
+# 1.5.0 apps byte for byte, so the gates start at 1.5.2, the release that ships the new app code (D-1203-1).
+perf_min=1.5.2
 perf_required() { ! ver_gt "$perf_min" "$version"; }
 [ -z "$accept_perf" ] || perf_required \
   || die "--accept-perf cannot be used below $perf_min because the performance records are waived"
